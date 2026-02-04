@@ -1,0 +1,145 @@
+.gba-contact-form {
+	padding: 4rem 1.5rem 5rem;
+	background: #0b1220;
+}
+
+.gba-contact-form__header {
+	text-align: center;
+	margin-bottom: 2.5rem;
+}
+
+.gba-contact-form__header h2 {
+	margin: 0 0 0.6rem;
+	font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+.gba-contact-form__header p {
+	margin: 0;
+	color: #94a3b8;
+}
+
+.gba-contact-form__card {
+	max-width: 920px;
+	margin: 0 auto;
+	background: #131b2e;
+	border: 1px solid rgba(148, 163, 184, 0.2);
+	border-radius: 24px;
+	padding: 2.5rem;
+	box-shadow: 0 24px 60px rgba(2, 6, 23, 0.45);
+}
+
+.gba-contact-form__form {
+	display: grid;
+	gap: 1.6rem;
+}
+
+.gba-contact-form__grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.4rem;
+}
+
+.gba-contact-form__form label {
+	display: flex;
+	flex-direction: column;
+	gap: 0.6rem;
+	font-size: 0.95rem;
+	color: #e2e8f0;
+}
+
+.gba-contact-form__form input,
+.gba-contact-form__form textarea,
+.gba-contact-form__form select {
+	background: #0b1220;
+	border: 1px solid rgba(148, 163, 184, 0.3);
+	border-radius: 12px;
+	padding: 0.9rem 1rem;
+	color: #ffffff;
+	font: inherit;
+}
+
+.gba-contact-form__form textarea {
+	resize: vertical;
+	min-height: 160px;
+}
+
+.gba-contact-form__form input:focus,
+.gba-contact-form__form textarea:focus,
+.gba-contact-form__form select:focus {
+	outline: none;
+	border-color: rgba(20, 184, 166, 0.8);
+	box-shadow: 0 0 0 2px rgba(20, 184, 166, 0.2);
+}
+
+.gba-contact-form__select {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+}
+
+.gba-contact-form__select select {
+	width: 100%;
+	appearance: none;
+	padding-right: 2.8rem;
+}
+
+.gba-contact-form__select-icon {
+	position: absolute;
+	right: 1rem;
+	color: #94a3b8;
+	pointer-events: none;
+}
+
+.gba-contact-form__submit {
+	width: 100%;
+	padding: 1.1rem;
+	border: none;
+	border-radius: 12px;
+	background: #14b8a6;
+	color: #042f2e;
+	font-size: 1.05rem;
+	font-weight: 700;
+	cursor: pointer;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gba-contact-form__submit:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 18px 40px rgba(20, 184, 166, 0.25);
+}
+
+.gba-contact-form__submit:disabled {
+	opacity: 0.7;
+	cursor: not-allowed;
+}
+
+.gba-contact-form__status {
+	margin-top: 1rem;
+	padding: 1rem;
+	border-radius: 8px;
+	font-size: 0.95rem;
+	text-align: center;
+	border: 1px solid;
+}
+
+.gba-contact-form__status--success {
+	background: rgba(20, 184, 166, 0.1);
+	color: #14b8a6;
+	border-color: rgba(20, 184, 166, 0.3);
+}
+
+.gba-contact-form__status--error {
+	background: rgba(239, 68, 68, 0.1);
+	color: #ef4444;
+	border-color: rgba(239, 68, 68, 0.3);
+}
+
+@media (max-width: 900px) {
+	.gba-contact-form__card {
+		padding: 2rem 1.5rem;
+	}
+
+	.gba-contact-form__grid {
+		grid-template-columns: 1fr;
+	}
+}
